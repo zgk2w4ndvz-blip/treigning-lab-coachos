@@ -1,0 +1,277 @@
+<title>Farm Academy Report Card</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+  /* ==========================================================================
+     Farm Academy S&C — parent report card
+     Print-first, single-theme "paper" document. Fill the ATHLETE object in the
+     script block below, open in a browser, Print → Save as PDF (Letter,
+     portrait, default margins).
+     ========================================================================== */
+  :root{
+    --paper:#fbf9f4; --card:#f4f1e8; --ink:#26221b; --meta:#8a8577;
+    --line:#dcd7c9; --green:#2e5b34; --green-soft:#e7ede4;
+    --amber:#b07a1e; --amber-soft:#f3ead6; --red:#a83c30; --red-soft:#f1e0dc;
+    --bar-empty:#e6e2d5;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#3a372f}
+  body{
+    background:var(--paper); color:var(--ink);
+    font:400 13px/1.5 "Public Sans",-apple-system,"Segoe UI",sans-serif;
+    font-variant-numeric:tabular-nums;
+    max-width:8.5in; margin:0 auto; padding:34px 40px;
+  }
+  .disp{font-family:"Archivo","Public Sans",sans-serif}
+  .label{font:600 10px/1.3 "Public Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--meta)}
+
+  /* header */
+  header{display:flex;justify-content:space-between;align-items:flex-end;
+    border-bottom:3px solid var(--green);padding-bottom:12px}
+  .brand .label{color:var(--green)}
+  .brand h1{font:800 24px/1.1 "Archivo",sans-serif;letter-spacing:-.01em}
+  .who{text-align:right}
+  .who .name{font:700 16px/1.2 "Archivo",sans-serif}
+  .who .meta{color:var(--meta);font-size:11px;margin-top:2px}
+
+  /* index hero */
+  .hero{display:flex;gap:24px;align-items:center;margin:18px 0 16px}
+  .hero .num{font:800 64px/1 "Archivo",sans-serif;letter-spacing:-.03em;color:var(--green)}
+  .hero .num small{font-size:22px;font-weight:700;color:var(--meta);letter-spacing:0}
+  .hero .side{flex:1}
+  .band-word{font:700 15px/1.2 "Archivo",sans-serif}
+  .delta{display:inline-block;font-weight:600;font-size:12px;padding:1px 8px;border-radius:2px;margin-left:8px;vertical-align:2px}
+  .delta.up{background:var(--green-soft);color:var(--green)}
+  .delta.flat{background:var(--card);color:var(--meta)}
+  .delta.down{background:var(--amber-soft);color:var(--amber)}
+  .hero .expl{color:var(--meta);font-size:11.5px;margin-top:4px;max-width:46ch}
+  .track{display:flex;gap:6px;margin-top:10px;align-items:center}
+  .track .dot{width:11px;height:11px;border-radius:50%;background:var(--bar-empty);border:1px solid var(--line)}
+  .track .dot.done{background:var(--green);border-color:var(--green)}
+  .track .dot.now{background:var(--paper);border:3px solid var(--green);width:13px;height:13px}
+  .track .cap{font-size:10px;color:var(--meta);margin-left:6px}
+
+  section{margin-bottom:14px}
+  h2{font:700 12px/1.3 "Archivo",sans-serif;letter-spacing:.07em;text-transform:uppercase;
+     color:var(--ink);border-top:1px solid var(--line);padding-top:10px;margin-bottom:8px}
+  h2 span{color:var(--meta);font-weight:500;text-transform:none;letter-spacing:0;margin-left:8px;font-family:"Public Sans",sans-serif}
+
+  /* sub-scores */
+  .subs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .sub{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:9px 11px}
+  .sub .top{display:flex;justify-content:space-between;align-items:baseline}
+  .sub .nm{font:700 12px/1.2 "Archivo",sans-serif}
+  .sub .sc{font:800 15px/1 "Archivo",sans-serif}
+  .sub .sc small{font-weight:500;font-size:10px;color:var(--meta)}
+  .pips{display:flex;gap:3px;margin:7px 0 6px}
+  .pip{height:6px;flex:1;border-radius:1px;background:var(--bar-empty)}
+  .pip.f{background:var(--green)}
+  .pip.h{background:linear-gradient(90deg,var(--green) 50%,var(--bar-empty) 50%)}
+  .sub .raw{display:flex;justify-content:space-between;font-size:11px;color:var(--meta)}
+  .sub .raw b{color:var(--ink);font-weight:600}
+  .d-up{color:var(--green);font-weight:600}
+  .d-flat{color:var(--meta)}
+  .d-down{color:var(--amber);font-weight:600}
+
+  /* power strip */
+  .powhead{display:flex;justify-content:space-between;align-items:baseline}
+  .powhead .pi{font:800 18px/1 "Archivo",sans-serif;color:var(--green)}
+  .powhead .pi small{font-weight:500;font-size:11px;color:var(--meta)}
+  .pow{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:8px}
+  .pt{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:8px 10px}
+  .pt .nm{font:600 10px/1.3 "Public Sans",sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--meta)}
+  .pt .sc{font:800 16px/1.1 "Archivo",sans-serif;margin-top:3px}
+  .pt .sc small{font-weight:500;font-size:10px;color:var(--meta)}
+  .pt .raw{font-size:10.5px;color:var(--meta);margin-top:2px}
+  .pow-note{font-size:10.5px;color:var(--meta);margin-top:6px;font-style:italic}
+
+  /* balance + focus + note row */
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:3px;padding:10px 12px}
+  .chip{display:inline-block;font:600 11px/1 "Public Sans",sans-serif;padding:4px 10px;border-radius:999px;margin:4px 0 6px}
+  .chip.green{background:var(--green-soft);color:var(--green)}
+  .chip.amber{background:var(--amber-soft);color:var(--amber)}
+  .chip.red{background:var(--red-soft);color:var(--red)}
+  .panel p{font-size:12px}
+  .note{border-left:3px solid var(--green);background:var(--card);padding:10px 14px;border-radius:0 3px 3px 0}
+  .note p{font-size:12.5px;font-style:italic}
+  .note .sig{font-style:normal;font-weight:600;font-size:11.5px;margin-top:6px;color:var(--green)}
+
+  footer{border-top:1px solid var(--line);margin-top:4px;padding-top:8px;
+    display:flex;justify-content:space-between;gap:24px}
+  footer .fine{font-size:9.5px;color:var(--meta);max-width:62ch}
+  footer .next{font:700 11px/1.4 "Archivo",sans-serif;white-space:nowrap;text-align:right}
+  footer .next span{display:block;font:600 9.5px/1.3 "Public Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--meta)}
+
+  @media print{
+    html{background:var(--paper)}
+    body{padding:0;max-width:none}
+    @page{size:letter portrait;margin:.55in .6in}
+    .sub,.pt,.panel,.note{break-inside:avoid}
+  }
+</style>
+
+<header>
+  <div class="brand">
+    <div class="label">The Farm Academy · Strength &amp; Conditioning</div>
+    <h1 class="disp">Athlete Report Card</h1>
+  </div>
+  <div class="who">
+    <div class="name" id="w-name"></div>
+    <div class="meta" id="w-meta"></div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="num disp"><span id="pi-num"></span><small id="pi-den"></small></div>
+  <div class="side">
+    <div><span class="band-word disp" id="pi-band"></span><span class="delta" id="pi-delta"></span></div>
+    <div class="expl">The Performance Index totals six body-control tests, each scored 0–5
+      against our standards for <span id="pi-agegrp"></span>. It compares your athlete only
+      to their own previous results.</div>
+    <div class="track" id="track"></div>
+  </div>
+</div>
+
+<section>
+  <h2>Body-control tests <span>score out of 5 · this round's raw result · change since last test</span></h2>
+  <div class="subs" id="subs"></div>
+</section>
+
+<section>
+  <h2>Power tests</h2>
+  <div class="powhead">
+    <div class="pi disp"><span id="pw-num"></span> <small>/ 25 &nbsp;Power Index</small><span class="delta" id="pw-delta"></span></div>
+  </div>
+  <div class="pow" id="pow"></div>
+  <div class="pow-note">Power scores are adjusted for your child's standing height, so growing
+    taller between tests doesn't inflate them — the score tracks real power, not growth.</div>
+</section>
+
+<section class="duo">
+  <div class="panel">
+    <div class="label">Balance check — left vs right</div>
+    <div class="chip" id="asym-chip"></div>
+    <p id="asym-text"></p>
+  </div>
+  <div class="panel">
+    <div class="label">Movement focus</div>
+    <div class="chip green" id="focus-chip"></div>
+    <p id="focus-text"></p>
+  </div>
+</section>
+
+<section class="note">
+  <div class="label" style="margin-bottom:4px">Coach's note</div>
+  <p id="coach-note"></p>
+  <div class="sig" id="coach-sig"></div>
+</section>
+
+<footer>
+  <div class="fine" id="fineprint"></div>
+  <div class="next"><span>Next assessment</span><span id="next-date" style="all:unset"></span></div>
+</footer>
+
+<script>
+/* =============================================================================
+   FILL THIS OBJECT PER ATHLETE, then print. Everything on the page renders
+   from it. deltas: pass null on round 1 (no arrows shown).
+   score: 0–5 in 0.5 steps. round: 1..totalRounds (dot track).
+   ============================================================================= */
+const ATHLETE = {
+  name: "Jordan R.",
+  age: 12, group: "Development (ages 11–12)",
+  round: 3, totalRounds: 7, date: "November 14, 2026",
+  coach: "Coach Frankie",
+  nextDate: "January 9, 2027",
+
+  performanceIndex: { score: 19.5, delta: +2.0 },   // /30
+  subscores: [
+    { name: "Upper push",  test: "Push-ups",            score: 3,   raw: "16 reps",  delta: +1   },
+    { name: "Upper pull",  test: "Inclined pull-ups",   score: 3,   raw: "12 reps",  delta: 0    },
+    { name: "Lower",       test: "Squats in 60 s",      score: 3,   raw: "29 reps",  delta: 0    },
+    { name: "Split leg",   test: "Single-leg squat",    score: 3.5, raw: "L3 · R4",  delta: +0.5 },
+    { name: "Torso hold",  test: "Front hover",         score: 3,   raw: "68 sec",   delta: +1   },
+    { name: "Torso flex",  test: "Twisting sit-ups",    score: 4,   raw: "31 reps",  delta: 0    },
+  ],
+  powerIndex: { score: 15, delta: +1 },              // /25
+  power: [
+    { name: "Broad jump",     score: 3, raw: "6'2\""       },
+    { name: "Triple jump",    score: 3, raw: "17'1\""      },
+    { name: "1-leg hop",      score: 3, raw: "L47\" · R51\"" },
+    { name: "1-leg triple",   score: 3, raw: "L128\" · R141\"" },
+    { name: "Lateral jump",   score: 3, raw: "L62\" · R66\"" },
+  ],
+  asymmetry: {
+    level: "amber",                                   // "green" | "amber" | "red"
+    headline: "12% — single-leg squat (left lower)",
+    text: "A left/right difference under 10% is normal. Jordan's is just above, so all " +
+          "single-leg work now starts on the left side with one extra set. We'll re-measure in January."
+  },
+  focus: {
+    chip: "Knee control on landings",
+    text: "From this fall's movement scan. We're building it into every warm-up and all " +
+          "single-leg work. Next movement scan: week 24."
+  },
+  coachNote: "Jordan's hover jumped from 44 to 68 seconds — that's the trunk strength we've been " +
+             "chasing all cycle, and it showed up in cleaner push-ups too. Next block we're going " +
+             "after the left leg: same drills, left side first, every session.",
+};
+
+/* ---- render ---------------------------------------------------------------- */
+const $ = id => document.getElementById(id);
+const half = s => { const p=[]; for(let i=1;i<=5;i++){ p.push(s>=i?"f":(s>=i-0.5?"h":"")); } return p; };
+const deltaChip = (el,d,unit) => {
+  if (d===null||d===undefined){ el.remove(); return; }
+  const up=d>0, flat=d===0;
+  el.classList.add(up?"up":flat?"flat":"down");
+  el.textContent = flat ? "— even with last test" : (up?"▲ +":"▼ ") + (up?d:d) + (unit||"") + " since last test";
+};
+const A = ATHLETE;
+$("w-name").textContent = A.name;
+$("w-meta").textContent = `Age ${A.age} · ${A.group} · ${A.date}`;
+$("pi-num").textContent = A.performanceIndex.score;
+$("pi-den").textContent = " / 30";
+$("pi-agegrp").textContent = `ages ${A.group.match(/\d+–\d+/)?.[0] ?? "their group"}`;
+const s = A.performanceIndex.score;
+$("pi-band").textContent = s>=24?"Advanced":s>=18?"Competent":s>=12?"Building":"Foundation";
+deltaChip($("pi-delta"), A.performanceIndex.delta);
+for (let i=1;i<=A.totalRounds;i++){
+  const d=document.createElement("div");
+  d.className="dot"+(i<A.round?" done":i===A.round?" now":"");
+  $("track").appendChild(d);
+}
+const cap=document.createElement("div");
+cap.className="cap"; cap.textContent=`Assessment ${A.round} of ${A.totalRounds}`;
+$("track").appendChild(cap);
+
+$("subs").innerHTML = A.subscores.map(x=>`
+  <div class="sub">
+    <div class="top"><span class="nm disp">${x.name}</span>
+      <span class="sc disp">${x.score}<small> /5</small></span></div>
+    <div class="pips">${half(x.score).map(c=>`<div class="pip ${c}"></div>`).join("")}</div>
+    <div class="raw"><span>${x.test}: <b>${x.raw}</b></span>
+      <span class="${x.delta===null?"d-flat":x.delta>0?"d-up":x.delta===0?"d-flat":"d-down"}">${
+        x.delta===null?"":x.delta>0?"▲ +"+x.delta:x.delta===0?"—":"▼ "+x.delta}</span></div>
+  </div>`).join("");
+
+$("pw-num").textContent = A.powerIndex.score;
+deltaChip($("pw-delta"), A.powerIndex.delta);
+$("pow").innerHTML = A.power.map(x=>`
+  <div class="pt"><div class="nm">${x.name}</div>
+    <div class="sc disp">${x.score}<small> /5</small></div>
+    <div class="raw">${x.raw}</div></div>`).join("");
+
+$("asym-chip").classList.add(A.asymmetry.level);
+$("asym-chip").textContent = A.asymmetry.headline;
+$("asym-text").textContent = A.asymmetry.text;
+$("focus-chip").textContent = A.focus.chip;
+$("focus-text").textContent = A.focus.text;
+$("coach-note").textContent = "“" + A.coachNote + "”";
+$("coach-sig").textContent = "— " + A.coach;
+$("next-date").textContent = A.nextDate;
+$("fineprint").textContent =
+  `Scores reflect ${A.name.split(" ")[0]}'s performance against our program standards for their ` +
+  `age group and their own previous results. They are a training tool, not a talent measure — at ` +
+  `these ages, rate of development varies enormously and says little about long-term potential. ` +
+  `Questions? Talk to ${A.coach} at any session.`;
+</script>

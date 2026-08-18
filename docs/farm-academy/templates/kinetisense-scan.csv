@@ -1,0 +1,2 @@
+scan_round,scan_date,athlete_name,group,posture_notes,ohsquat_notes,slsquat_L_notes,slsquat_R_notes,balance_L_sway,balance_R_sway,shoulder_flex_L_deg,shoulder_flex_R_deg,shoulder_abd_L_deg,shoulder_abd_R_deg,priority_1,priority_2,priority_3,referral_flag,consent_on_file
+baseline,2026-09-01,EXAMPLE Jordan R.,B,level,mild valgus L on rep 4-5,pelvic drop,clean,,,,,,,knee control on landings (L),,,no,yes

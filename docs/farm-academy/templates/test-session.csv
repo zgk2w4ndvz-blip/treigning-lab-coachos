@@ -1,0 +1,2 @@
+round,test_date,athlete_name,dob,age,group,sex,height_in,mass_lb,pushups,pullup_mode,pullup_bar_height_cm,pullups,squat_load_pct,squats_60s,hover_s,slsquat_mode,slsquat_L,slsquat_R,twist_situps_60s,broad_in,triple_in,slhop_L_in,slhop_R_in,sltriplehop_L_in,sltriplehop_R_in,lateral_L_in,lateral_R_in,notes
+baseline,2026-09-01,EXAMPLE Jordan R.,2014-03-12,12,B,M,60,90,16,inclined,95,12,5,29,68,on_12in_box,3,4,31,74,205,47,51,128,141,62,66,
