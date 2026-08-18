@@ -1,0 +1,178 @@
+<title>Test Day Pocket Cards</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+  /* Farm Academy S&C — judge pocket cards. Print on cardstock, cut on the
+     dashed lines, laminate. Two cards per printed page (Letter). */
+  :root{
+    --paper:#fbf9f4; --card:#f4f1e8; --ink:#26221b; --meta:#8a8577;
+    --line:#dcd7c9; --green:#2e5b34; --green-soft:#e7ede4;
+    --red:#a83c30; --red-soft:#f1e0dc; --amber:#b07a1e; --amber-soft:#f3ead6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#3a372f}
+  body{background:var(--paper);color:var(--ink);
+    font:400 12px/1.45 "Public Sans",-apple-system,"Segoe UI",sans-serif;
+    max-width:8.5in;margin:0 auto;padding:24px 32px;font-variant-numeric:tabular-nums}
+  .intro{margin-bottom:18px;border-bottom:3px solid var(--green);padding-bottom:10px}
+  .intro .eyebrow{font:600 10px/1.3 "Public Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+  .intro h1{font:800 22px/1.15 "Archivo",sans-serif}
+  .intro p{color:var(--meta);font-size:11.5px;margin-top:4px;max-width:70ch}
+
+  .cardx{border:1.5px dashed var(--meta);border-radius:6px;background:var(--paper);
+    padding:14px 18px;margin-bottom:16px;break-inside:avoid;position:relative}
+  .cardx .scissors{position:absolute;top:-9px;left:14px;background:var(--paper);padding:0 6px;color:var(--meta);font-size:11px}
+  .head{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--green);padding-bottom:6px;margin-bottom:8px}
+  .head h2{font:800 16px/1.15 "Archivo",sans-serif}
+  .head .unit{font:700 11px/1.3 "Archivo",sans-serif;color:var(--green);text-transform:uppercase;letter-spacing:.06em}
+  .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:12px}
+  .blk h3{font:700 10px/1.3 "Archivo",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--meta);margin-bottom:4px}
+  .blk ul{list-style:none}
+  .blk li{padding-left:14px;position:relative;margin-bottom:3px}
+  .blk li::before{content:"•";position:absolute;left:2px;color:var(--green);font-weight:700}
+  .no li::before{content:"✕";color:var(--red);font-size:10px;top:1px}
+  .no{background:var(--red-soft);border-radius:4px;padding:8px 10px}
+  .no h3{color:var(--red)}
+  .setup{background:var(--card);border-radius:4px;padding:8px 10px;margin-bottom:8px}
+  .setup b{font-weight:600}
+  .term{margin-top:8px;background:var(--amber-soft);border-radius:4px;padding:6px 10px;font-size:11px}
+  .term b{color:var(--amber);text-transform:uppercase;font:700 10px/1.3 "Archivo",sans-serif;letter-spacing:.06em}
+  .bands{margin-top:8px;font-size:10.5px;color:var(--meta)}
+  .bands b{color:var(--ink);font-weight:600}
+  @media print{
+    html{background:var(--paper)}
+    body{padding:0;max-width:none}
+    @page{size:letter portrait;margin:.5in .55in}
+    .intro{display:none}
+  }
+</style>
+
+<div class="intro">
+  <div class="eyebrow">The Farm Academy · Strength &amp; Conditioning</div>
+  <h1>Test day pocket cards</h1>
+  <p>One card per test. Print on cardstock, cut on the dashed lines, laminate. The judge at each
+  station runs the station from this card. Universal rules: a rep with a listed fault does not
+  count — call it out loud in real time; pain stops the test and gets logged; every cell on the
+  score sheet gets a value or <b>DNP — reason</b>, never a blank.</p>
+</div>
+
+<!-- 1 PUSH-UP -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>1 · Push-up</h2><div class="unit">Max reps · no time cap</div></div>
+  <div class="setup"><b>Setup:</b> folded towel on floor under chest. Straight-leg position, rigid spine, hands medium width (elbows in or out — athlete's choice, keep it consistent).</div>
+  <div class="grid">
+    <div class="blk"><h3>A rep counts when</h3><ul>
+      <li>Chest lightly touches the towel at the bottom</li>
+      <li>Elbows reach full extension at the top</li>
+      <li>Torso stays rigid the whole rep</li></ul></div>
+    <div class="blk no"><h3>No count</h3><ul>
+      <li>Short range — chest misses towel</li>
+      <li>Arched (sagging) back</li>
+      <li>Flexed hips — butt in the air</li></ul></div>
+  </div>
+  <div class="term"><b>End test:</b> athlete stops, or can no longer produce a countable rep.</div>
+</div>
+
+<!-- 2 SQUAT -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>2 · Squat — 60 seconds</h2><div class="unit">Valid reps in 60 s</div></div>
+  <div class="setup"><b>Setup:</b> load on chest per group — <b>A: none · B: 5% BW · C: 10% BW</b> (sand tube in towel or med ball; write actual lbs on sheet). Feet shoulder width, toes out 30–45°. Volunteer runs clock, calls "half" and "ten seconds". Judge counts valid reps only.</div>
+  <div class="grid">
+    <div class="blk"><h3>A rep counts when</h3><ul>
+      <li>Descent starts by sitting <b>down and back</b></li>
+      <li>Hip drops below the knee</li>
+      <li>Heels stay flat throughout</li>
+      <li>Full stand-up between reps</li></ul></div>
+    <div class="blk no"><h3>No count</h3><ul>
+      <li>Heels lift off the floor</li>
+      <li>Hip stays above knee (shallow)</li>
+      <li>Knees drive far forward, torso collapses</li></ul></div>
+  </div>
+  <div class="term"><b>End test:</b> at 60 s. Record total valid reps.</div>
+</div>
+
+<!-- 3 HOVER -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>3 · Front hover</h2><div class="unit">Seconds held</div></div>
+  <div class="setup"><b>Setup:</b> straight-arm hover (hands, not elbows). Straight line shoulders → hips → knees → ankles. Stopwatch starts when position is set.</div>
+  <div class="grid">
+    <div class="blk"><h3>Hold is valid while</h3><ul>
+      <li>Body line stays straight</li>
+      <li>Arms stay straight, hands under shoulders</li></ul></div>
+    <div class="blk no"><h3>Faults</h3><ul>
+      <li>Arched / sagging back</li>
+      <li>Flexed hips (butt rising)</li></ul></div>
+  </div>
+  <div class="term"><b>Warnings &amp; end:</b> max <b>2 brief warnings</b> on a fault. If a faulty position is held <b>5 s or more</b>, stop the watch and record time <b>minus 5 seconds</b>. Otherwise ends when the athlete drops.</div>
+</div>
+
+<!-- 4 PULL-UP -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>4 · Pull-up</h2><div class="unit">Max reps · mode on sheet</div></div>
+  <div class="setup"><b>Vertical (Group C, some B):</b> underhand grip, shoulder width or slightly narrower. <b>Inclined (Group A, some B):</b> bar at recorded height, body straight, heels on floor. Check the athlete's sheet for their mode — it never changes mid-year.</div>
+  <div class="grid">
+    <div class="blk"><h3>A rep counts when</h3><ul>
+      <li>Start at straight elbows, lats <b>engaged</b> (no dead hang)</li>
+      <li>Vertical: chin in line with or above bar</li>
+      <li>Inclined: chest touches the bar, torso rigid</li></ul></div>
+    <div class="blk no"><h3>No count</h3><ul>
+      <li>Chin/chest short of the bar</li>
+      <li>Kipping / leg drive</li>
+      <li>Inclined: hips sag or pike</li></ul></div>
+  </div>
+  <div class="term"><b>End test:</b> athlete stops or no countable rep remains. Often the hardest test — zero is a valid, recordable result.</div>
+</div>
+
+<!-- 5 ONE-LEG SQUAT -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>5 · Single-leg squat</h2><div class="unit">Reps per leg · cap 5</div></div>
+  <div class="setup"><b>B/C:</b> standing ON the box, free leg in the air beside it, arms out for balance. <b>A:</b> sitting back TO the 18" box, free leg in front. Test <b>left and right separately</b> — the sheet has a cell for each. Max 5 reps per leg, by design.</div>
+  <div class="grid">
+    <div class="blk"><h3>A rep counts when</h3><ul>
+      <li>Slow, controlled descent</li>
+      <li>B/C: thigh reaches parallel with the box or just below</li>
+      <li>A: glutes touch the box, stand without push-off</li>
+      <li>Knee tracks over the middle toes</li></ul></div>
+    <div class="blk no"><h3>No count</h3><ul>
+      <li>Free leg braces against the box (the one real cheat)</li>
+      <li>Loses balance / hand touches down</li>
+      <li>Doesn't reach depth</li></ul></div>
+  </div>
+  <div class="term"><b>Record:</b> L ___ / R ___ (never "both about the same"). Score is the average; asymmetry math needs both.</div>
+</div>
+
+<!-- 6 TWISTING SIT-UP -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>6 · Twisting sit-up — 60 seconds</h2><div class="unit">Valid reps in 60 s</div></div>
+  <div class="setup"><b>Setup (Janda):</b> athlete on a towel, backs of ankles braced against a bar/weight — nobody holds the feet down. Fists clenched, forearms/fists stay within a few cm of the thighs. Judge holds open palms level with the front of each knee. Volunteer runs the clock.</div>
+  <div class="grid">
+    <div class="blk"><h3>A rep counts when</h3><ul>
+      <li>Smooth roll up — no jerk off the floor</li>
+      <li>Twist until the fist touches the palm <b>outside</b> the knee (alternate sides)</li>
+      <li>Down until shoulder blades touch the towel</li></ul></div>
+    <div class="blk no"><h3>No count</h3><ul>
+      <li>Bouncing off the floor</li>
+      <li>Arms thrown overhead for momentum</li>
+      <li>Feet held down by a person</li>
+      <li>Fist misses the palm target</li></ul></div>
+  </div>
+  <div class="term"><b>End test:</b> at 60 s. Record total valid reps.</div>
+</div>
+
+<!-- 7 JUMPS -->
+<div class="cardx"><span class="scissors">✂</span>
+  <div class="head"><h2>7 · Jump battery — all five tests</h2><div class="unit">Distance · best attempt</div></div>
+  <div class="setup"><b>Order:</b> broad (3 att.) → triple (2) → SL hop (3/leg) → SL triple hop (2/leg) → lateral (2/leg). Runs FIRST, on fresh legs. Measure start line → <b>rearmost heel</b>, tape flat, read at eye level. Recorder writes every attempt; workbook takes the best. ~45–60 s rest between attempts.</div>
+  <div class="grid">
+    <div class="blk"><h3>A jump counts when</h3><ul>
+      <li>Landing is <b>stuck</b> — balanced, held ~2 s</li>
+      <li>Broad/triple: two-foot landing</li>
+      <li>SL hop/triple: same-leg landing, stuck</li>
+      <li>Lateral: record by <b>push-off</b> leg, land opposite leg</li>
+      <li>Triple: hop–step–jump, continuous</li></ul></div>
+    <div class="blk no"><h3>No count</h3><ul>
+      <li>Stumble, extra step, or hand down on landing</li>
+      <li>Foot over the start line</li>
+      <li>Wrong landing foot pattern</li></ul></div>
+  </div>
+  <div class="term"><b>Record:</b> bilateral tests need L and R. Also confirm the check-in table captured <b>height + mass</b> — the Power Index cannot be computed without height.</div>
+</div>

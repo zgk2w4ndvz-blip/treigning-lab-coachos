@@ -1,0 +1,168 @@
+<title>Consent and Health History Packet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:ital,wght@0,400;0,600;1,400&display=swap">
+<style>
+  /* Farm Academy S&C — participation consent + medical intake. Print version;
+     the DocuSeal e-sign template mirrors these fields. Two pages, Letter. */
+  :root{
+    --paper:#fbf9f4; --card:#f4f1e8; --ink:#26221b; --meta:#8a8577;
+    --line:#dcd7c9; --green:#2e5b34; --green-soft:#e7ede4; --amber-soft:#f3ead6; --amber:#b07a1e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:#3a372f}
+  body{background:var(--paper);color:var(--ink);
+    font:400 12px/1.5 "Public Sans",-apple-system,"Segoe UI",sans-serif;
+    max-width:8.5in;margin:0 auto;padding:34px 48px}
+  header{border-bottom:3px solid var(--green);padding-bottom:10px;margin-bottom:16px;
+    display:flex;justify-content:space-between;align-items:flex-end}
+  .eyebrow{font:600 10px/1.3 "Public Sans",sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--green)}
+  h1{font:800 22px/1.15 "Archivo",sans-serif}
+  .retn{font-size:10px;color:var(--meta);text-align:right;max-width:22ch}
+  h2{font:700 12px/1.3 "Archivo",sans-serif;letter-spacing:.06em;text-transform:uppercase;
+     border-top:1px solid var(--line);padding-top:12px;margin:14px 0 8px}
+  p{margin-bottom:8px;max-width:76ch}
+  .row{display:flex;gap:14px;margin-bottom:8px}
+  .f{flex:1}
+  .f label{display:block;font:600 9.5px/1.3 "Public Sans",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--meta);margin-bottom:2px}
+  .f .line{border-bottom:1.5px solid var(--ink);height:20px}
+  .f.s{flex:0 0 110px}
+  .chk{display:flex;align-items:flex-start;gap:8px;margin-bottom:6px;max-width:76ch}
+  .chk .box{flex:0 0 14px;height:14px;border:1.5px solid var(--ink);border-radius:2px;margin-top:2px}
+  table{width:100%;border-collapse:collapse;margin-bottom:8px}
+  th,td{border:1px solid var(--line);padding:5px 8px;text-align:left;font-size:11px}
+  th{background:var(--card);font:700 9.5px/1.3 "Archivo",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--meta)}
+  td.write{height:22px}
+  .yn{white-space:nowrap;text-align:center;width:90px}
+  .consent{background:var(--card);border-radius:4px;padding:10px 14px;margin-bottom:10px}
+  .consent p{font-size:11.5px}
+  .initial{display:flex;justify-content:flex-end;gap:8px;align-items:flex-end;margin-top:6px}
+  .initial .il{border-bottom:1.5px solid var(--ink);width:70px;height:18px}
+  .initial span{font:600 9.5px/1.3 "Public Sans",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--meta)}
+  .video{background:var(--amber-soft);border-radius:4px;padding:10px 14px;margin-bottom:10px}
+  .video .tag{font:700 10px/1.3 "Archivo",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+  .sigrow{display:flex;gap:14px;margin-top:14px}
+  .pagebreak{break-before:page}
+  footer{border-top:1px solid var(--line);margin-top:16px;padding-top:8px;font-size:9.5px;color:var(--meta)}
+  @media print{
+    html{background:var(--paper)}
+    body{padding:0;max-width:none}
+    @page{size:letter portrait;margin:.55in .65in}
+  }
+</style>
+
+<header>
+  <div>
+    <div class="eyebrow">The Farm Academy · Strength &amp; Conditioning</div>
+    <h1>Consent &amp; Health History Packet</h1>
+  </div>
+  <div class="retn">Return before your athlete's first assessment day</div>
+</header>
+
+<h2>Athlete information</h2>
+<div class="row">
+  <div class="f"><label>Athlete full name</label><div class="line"></div></div>
+  <div class="f s"><label>Date of birth</label><div class="line"></div></div>
+  <div class="f s"><label>Age</label><div class="line"></div></div>
+</div>
+<div class="row">
+  <div class="f"><label>Primary sport(s)</label><div class="line"></div></div>
+  <div class="f"><label>Other regular physical activities</label><div class="line"></div></div>
+</div>
+
+<h2>Parent / guardian &amp; emergency contact</h2>
+<div class="row">
+  <div class="f"><label>Parent / guardian name</label><div class="line"></div></div>
+  <div class="f"><label>Phone</label><div class="line"></div></div>
+  <div class="f"><label>Email</label><div class="line"></div></div>
+</div>
+<div class="row">
+  <div class="f"><label>Emergency contact (if different)</label><div class="line"></div></div>
+  <div class="f"><label>Phone</label><div class="line"></div></div>
+  <div class="f"><label>Relationship to athlete</label><div class="line"></div></div>
+</div>
+
+<h2>Health history</h2>
+<p>Answer for your athlete. "Yes" answers don't exclude anyone from the program
+— they tell us how to coach safely. Please give details for any "Yes".</p>
+<table>
+  <tr><th>Question</th><th class="yn">Yes / No</th><th>Details</th></tr>
+  <tr><td>Any injury in the past 12 months (sprain, fracture, overuse pain)?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Any surgery, ever?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Asthma or breathing difficulty with exercise?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Heart condition, or ever fainted / had chest pain during exercise?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Diabetes, seizure disorder, or other ongoing medical condition?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Current medications we should know about?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Allergies (including severity / EpiPen)?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Any current pain during running, jumping, or exercise?</td><td class="yn">☐ Y &nbsp; ☐ N</td><td class="write"></td></tr>
+  <tr><td>Anything else that helps us coach your athlete well?</td><td class="yn"></td><td class="write"></td></tr>
+</table>
+<div class="row">
+  <div class="f"><label>Physician / clinic name (optional)</label><div class="line"></div></div>
+  <div class="f"><label>Physician phone (optional)</label><div class="line"></div></div>
+</div>
+
+<div class="pagebreak"></div>
+
+<h2>Consents — please read and initial each</h2>
+
+<div class="consent">
+  <p><strong>1 · Participation.</strong> I give permission for my athlete to
+  participate in the Farm Academy strength &amp; conditioning program:
+  supervised body-weight and light-resistance training (medicine balls,
+  elastic bands, sand-filled implements — no barbells, dumbbells, or weight
+  plates) and periodic fitness assessments including body-weight exercise
+  tests and jumping tests. I understand all physical activity carries some
+  risk of injury, that the program is designed and supervised to minimize that
+  risk, and that my athlete may withdraw from any activity at any time.</p>
+  <div class="initial"><span>Parent initials</span><div class="il"></div></div>
+</div>
+
+<div class="consent">
+  <p><strong>2 · Measurements.</strong> I consent to routine performance
+  measurements: height, body weight, exercise repetitions and hold times, and
+  jump distances. These are used to score assessments, guide my athlete's
+  program, and produce the report card sent home to me. My athlete's results
+  are never ranked against, or shared with, other families.</p>
+  <div class="initial"><span>Parent initials</span><div class="il"></div></div>
+</div>
+
+<div class="consent">
+  <p><strong>3 · Emergency care.</strong> In an emergency where I cannot be
+  reached, I authorize program staff to obtain medical care for my athlete,
+  and I agree to be responsible for any resulting costs.</p>
+  <div class="initial"><span>Parent initials</span><div class="il"></div></div>
+</div>
+
+<div class="video">
+  <div class="tag">Separate consent — video movement screening (optional)</div>
+  <p><strong>4 · Kinetisense movement screen.</strong> A few times per year the
+  program uses Kinetisense, a camera-based 3-D movement analysis tool, to
+  assess movement quality (posture, squat mechanics, balance). This involves
+  <strong>video capture of my athlete</strong> performing simple movements.
+  Recordings and reports are stored securely, used only for coaching within
+  this program, never posted publicly or shared outside program staff, and
+  deleted within <strong>[retention period, e.g. 12 months]</strong> of my
+  athlete leaving the program. I may withdraw this consent at any time in
+  writing; my athlete then skips the scan and participates fully in everything
+  else.</p>
+  <div class="chk"><div class="box"></div><span><strong>I consent</strong> to video capture for movement screening as described.</span></div>
+  <div class="chk"><div class="box"></div><span><strong>I decline</strong> — my athlete will skip the movement scans only.</span></div>
+  <div class="initial"><span>Parent initials</span><div class="il"></div></div>
+</div>
+
+<h2>Signature</h2>
+<p>I confirm I am the parent or legal guardian of the athlete named above,
+that the health information provided is accurate to the best of my knowledge,
+and that I will inform program staff of any changes during the year.</p>
+<div class="sigrow">
+  <div class="f"><label>Parent / guardian signature</label><div class="line" style="height:28px"></div></div>
+  <div class="f"><label>Printed name</label><div class="line" style="height:28px"></div></div>
+  <div class="f s"><label>Date</label><div class="line" style="height:28px"></div></div>
+</div>
+
+<footer>
+  The Farm Academy Strength &amp; Conditioning · Coach: [coach name] ·
+  [phone / email] · This form is retained securely for the duration of the
+  athlete's enrollment. This document is an internal program form and is not
+  a substitute for legal advice — have your own advisor review liability
+  language for your state before first use.
+</footer>
