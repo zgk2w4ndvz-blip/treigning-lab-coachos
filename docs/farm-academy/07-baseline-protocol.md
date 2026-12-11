@@ -221,7 +221,8 @@ station from the pocket card. Operating notes:
 - Judge calls faults out loud in real time ("no count — chest didn't touch")
   so athletes self-correct; the count everyone hears is the count that stands.
 - Hover: judge gives max two warnings on faulty position; 5 s sustained fault
-  terminates (record time minus 5 s).
+  terminates (record time minus 5 s). **Capped at 3:00** — stop the watch and
+  record 180 s.
 - 1-leg squat: L and R separately, cap 5 per leg.
 - Timed tests (squat, sit-up): volunteer runs the clock and calls "half" and
   "ten seconds"; judge counts valid reps only.

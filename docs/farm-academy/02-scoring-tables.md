@@ -70,32 +70,45 @@ differences in these tests are small enough that splitting adds false precision.
 > leaving 10 unscored — read 1 point as 10–18. His hover bands share endpoints
 > (90–120 / 60–90); the tables above close them.
 
-## Group B · Ages 11–12 — program-internal (combined)
+## Recalibration log
+
+**Dec 11, 2026 — recalibrated after Retest 1.** Group A, Group B (except
+vertical chin-ups) and all Power Index bands were rebuilt from the Farm Academy
+roster's own baseline + Retest 1 results, pooled within each tier (Power: all
+athletes, 29 tests). Cut points: 2 = 25th percentile, 3 = 50th, 4 = 75th,
+5 = 90th. Two deliberate departures from the pure percentile rule: **1 = any
+completed rep** (0 is reserved for "could not do the test," as in Baker's
+tables), and **the hover is capped at 3:00 — a 5 means holding the full 3:00**.
+Group B vertical chin-ups keep the original anchors (one athlete — too little
+data). Group C is Baker's published tables and is never recalibrated. The
+original program-internal tables are in this file's git history.
+
+## Group B · Ages 11–12 — recalibrated Dec 2026
 
 | Test | 5 | 4 | 3 | 2 | 1 | 0 |
 |---|---|---|---|---|---|---|
-| Push-ups | ≥28 | 21–27 | 14–20 | 7–13 | 2–6 | 0–1 |
+| Push-ups | ≥28 | 25–27 | 19–24 | 15–18 | 1–14 | 0 |
 | Pull-ups — vertical chin-up | ≥9 | 6–8 | 4–5 | 2–3 | 1 | 0 |
-| Pull-ups — *inclined* (if used) | ≥22 | 16–21 | 11–15 | 6–10 | 1–5 | 0 |
+| Pull-ups — *inclined* (if used) | ≥24 | 16–23 | 10–15 | 6–9 | 1–5 | 0 |
 | 1-leg squats on 12" box, avg | 5 | 4 | 3 | 2 | 1 | 0 |
-| Squats in 60 s, +5% BW on chest | ≥38 | 31–37 | 24–30 | 17–23 | 9–16 | ≤8 |
-| Front hover, straight arms (s) | >90 | 71–90 | 46–70 | 26–45 | 10–25 | <10 |
-| Twisting sit-ups in 60 s | ≥35 | 29–34 | 22–28 | 15–21 | 8–14 | ≤7 |
+| Squats in 60 s, +5% BW on chest | ≥75 | 72–74 | 48–71 | 41–47 | 1–40 | 0 |
+| Front hover, straight arms (s) — **capped at 3:00** | 3:00 | 2:35–2:59 | 2:10–2:34 | 1:48–2:09 | 0:10–1:47 | <10 s |
+| Twisting sit-ups in 60 s | ≥56 | 44–55 | 37–43 | 30–36 | 1–29 | 0 |
 
 Pick vertical **or** inclined per athlete at baseline and keep it for the year.
 If an athlete graduates from inclined to vertical mid-year, note it — their
 pull-up score will drop and that is not a regression.
 
-## Group A · Ages 8–10 — program-internal (combined)
+## Group A · Ages 8–10 — recalibrated Dec 2026
 
 | Test | 5 | 4 | 3 | 2 | 1 | 0 |
 |---|---|---|---|---|---|---|
-| Push-ups (floor, toes) | ≥20 | 15–19 | 10–14 | 5–9 | 1–4 | 0 |
-| Inclined pull-ups (bar at hip height) | ≥18 | 13–17 | 9–12 | 5–8 | 1–4 | 0 |
+| Push-ups (floor, toes) | ≥42 | 34–41 | 29–33 | 22–28 | 1–21 | 0 |
+| Inclined pull-ups (bar at hip height) | ≥62 | 41–61 | 20–40 | 15–19 | 1–14 | 0 |
 | 1-leg squats **to** 18" box, avg | 5 | 4 | 3 | 2 | 1 | 0 |
-| Squats in 60 s, body-weight only | ≥35 | 28–34 | 21–27 | 14–20 | 7–13 | ≤6 |
-| Front hover, straight arms (s) | >75 | 61–75 | 41–60 | 21–40 | 8–20 | <8 |
-| Twisting sit-ups in 60 s | ≥30 | 24–29 | 18–23 | 12–17 | 6–11 | ≤5 |
+| Squats in 60 s, body-weight only | ≥75 | 60–74 | 54–59 | 50–53 | 1–49 | 0 |
+| Front hover, straight arms (s) — **capped at 3:00** | 3:00 | 2:35–2:59 | 2:11–2:34 | 1:51–2:10 | 0:10–1:50 | <10 s |
+| Twisting sit-ups in 60 s | ≥47 | 43–46 | 37–42 | 32–36 | 1–31 | 0 |
 
 ---
 
@@ -151,11 +164,11 @@ Five scored components, out of 25:
 
 | Component | Ratio source | 5 | 4 | 3 | 2 | 1 | 0 |
 |---|---|---|---|---|---|---|---|
-| Broad jump | distance ÷ height | ≥1.45 | 1.30–1.44 | 1.15–1.29 | 1.00–1.14 | 0.85–0.99 | <0.85 |
-| Triple jump | distance ÷ height | ≥4.20 | 3.70–4.19 | 3.20–3.69 | 2.70–3.19 | 2.20–2.69 | <2.20 |
-| Single-leg hop | **avg of L/R** ÷ height | ≥1.00 | 0.88–0.99 | 0.76–0.87 | 0.64–0.75 | 0.52–0.63 | <0.52 |
-| SL triple hop | **avg of L/R** ÷ height | ≥2.90 | 2.50–2.89 | 2.10–2.49 | 1.70–2.09 | 1.30–1.69 | <1.30 |
-| Lateral jump | **avg of L/R** ÷ height | ≥1.30 | 1.15–1.29 | 1.00–1.14 | 0.85–0.99 | 0.70–0.84 | <0.70 |
+| Broad jump | distance ÷ height | ≥1.37 | 1.33–1.36 | 1.28–1.32 | 1.20–1.27 | 0.85–1.19 | <0.85 |
+| Triple jump | distance ÷ height | ≥3.80 | 3.67–3.79 | 3.54–3.66 | 3.31–3.53 | 2.20–3.30 | <2.20 |
+| Single-leg hop | **avg of L/R** ÷ height | ≥1.10 | 1.08–1.09 | 1.00–1.07 | 0.94–0.99 | 0.52–0.93 | <0.52 |
+| SL triple hop | **avg of L/R** ÷ height | ≥3.54 | 3.32–3.53 | 2.97–3.31 | 2.83–2.96 | 1.30–2.82 | <1.30 |
+| Lateral jump | **avg of L/R** ÷ height | ≥1.14 | 1.09–1.13 | 1.04–1.08 | 0.96–1.03 | 0.70–0.95 | <0.70 |
 
 Same provenance caveat as Groups A and B: these bands are program-internal,
 built to spread this population sensibly, and recalibrated against your own

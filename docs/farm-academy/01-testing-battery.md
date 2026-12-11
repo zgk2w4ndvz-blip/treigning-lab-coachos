@@ -58,7 +58,9 @@ collapsing forward, or the hip doesn't get below the knee. Count for 60 s.
 through hips, knees, ankles. Hold as long as possible. As they fatigue they
 will arch the back or flex the hips to cheat the leverage. Give **two brief
 warnings**. If the faulty position holds for 5 seconds or more, terminate the
-test and record the time **minus those 5 seconds**.
+test and record the time **minus those 5 seconds**. **Cap: 3:00.** Stop the
+watch at 3:00 and record 180 s — a full 3:00 is the top score. (Cap added
+Dec 2026; Baseline and Retest 1 times were uncapped.)
 
 **4 · Pull-up.**
 - *Vertical (Groups B/C):* Underhand grip, shoulder-width or slightly
